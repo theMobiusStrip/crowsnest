@@ -3,7 +3,7 @@
 [![CI](https://github.com/theMobiusStrip/crowsnest/actions/workflows/ci.yml/badge.svg)](https://github.com/theMobiusStrip/crowsnest/actions/workflows/ci.yml)
 [![Node.js >=22](https://img.shields.io/badge/Node.js-%3E%3D22-brightgreen)](https://nodejs.org/)
 [![TypeScript ^5.6](https://img.shields.io/badge/TypeScript-%5E5.6-3178C6)](https://www.typescriptlang.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 Local-first ingest + detection service for the [coble](https://github.com/theMobiusStrip/coble)
 coding-agent fleet. Agents ship their tool-decision events here; crowsnest stores them, runs
@@ -104,3 +104,9 @@ crowsnest/
   migrations/            # ClickHouse DDL (events, detections, incidents view, triage)
   docker/                # docker-compose: ClickHouse
 ```
+
+## License
+
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.
